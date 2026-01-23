@@ -43,4 +43,4 @@ Route::prefix('admin')->middleware(['auth'])->group(function () {
         ->names('admin.usuarios');
 });
 
-
+// Este es una plantilla de rutas para un sistema de gestión de biblioteca con autenticación y panel de administración.
